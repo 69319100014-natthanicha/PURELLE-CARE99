@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PURELLE CARE | บำรุงผิวหน้าด้วยสารสกัดจากธรรมชาติ</title>
+  
+  <!-- Google Fonts: Prompt (หัวข้อ) และ Sarabun (เนื้อหา) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo">
+        <img src="images/logo.png" alt="PURELLE CARE Logo">
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">หน้าแรก</a></li>
+          <li><a href="#features" class="nav-link">จุดเด่นของเรา</a></li>
+          <li><a href="#products" class="nav-link">ผลิตภัณฑ์</a></li>
+          <li><a href="#promotion" class="nav-link">โปรโมชั่น</a></li>
+        </ul>
+        <a href="#promotion" class="btn btn-primary nav-cta">รับสิทธิ์ส่วนลด</a>
+      </nav>
+
+      <!-- Hamburger Menu สำหรับมือถือ -->
+      <button class="hamburger" id="hamburger" aria-label="เปิดเมนู">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <div class="hero-banner-wrapper">
+        <img src="images/banner.jpg" alt="PURELLE CARE Get Discount Up To 40%" class="hero-banner">
+      </div>
+      <div class="hero-sub-bar">
+        <p class="hero-tagline">สัมผัสการบำรุงผิวอย่างอ่อนโยนด้วยสารสกัดจากธรรมชาติ สูตรเฉพาะสำหรับผิวแพ้ง่าย</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-secondary">ดูผลิตภัณฑ์ทั้งหมด</a>
+          <a href="#promotion" class="btn btn-primary">โปรโมชั่นพิเศษสิ้นปี</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section (จุดเด่น 3 ไอคอน) -->
+  <section id="features" class="features-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">WHY PURELLE CARE</span>
+        <h2>ความอ่อนโยนที่ผิวคุณสัมผัสได้</h2>
+        <p>คัดสรรคุณค่าจากธรรมชาติ เพื่อฟื้นฟูและปกป้องผิวอย่างล้ำลึก</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon-box">
+            <img src="images/icon-01.png" alt="สารสกัดจากธรรมชาติ 100%">
+          </div>
+          <h3>สารสกัดจากธรรมชาติ</h3>
+          <p>ปราศจากสารเคมีอันตราย พาราเบน และแอลกอฮอล์ อ่อนโยนต่อทุกสภาพผิวแม้ผิวบอบบางแพ้ง่าย</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box">
+            <img src="images/icon-02.png" alt="เติมความชุ่มชื้นล้ำลึก">
+          </div>
+          <h3>ล็อกความชุ่มชื้นยาวนาน</h3>
+          <p>เนื้อสัมผัสซึมซาบไว ไม่เหนียวเหนอะหนะ ช่วยกักเก็บน้ำใต้ชั้นผิวให้ดูอิ่มฟูและสุขภาพดีตลอดวัน</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box">
+            <img src="images/icon-03.png" alt="ฟื้นฟูผิวกระจ่างใส">
+          </div>
+          <h3>ฟื้นฟูผิวกระจ่างใส</h3>
+          <p>ช่วยลดเลือนรอยดำจากสิว พร้อมยกกระชับผิวหน้าให้เรียบเนียน แลดูกระจ่างใสอย่างเป็นธรรมชาติ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section (Grid สินค้า 2 รายการ) -->
+  <section id="products" class="products-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">OUR PRODUCTS</span>
+        <h2>ผลิตภัณฑ์ดูแลผิวแนะนำ</h2>
+        <p>ดูแลผิวหน้าครบสูตรในทุกวัน เพื่อผลลัพธ์ผิวสวยสุขภาพดี</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="images/product-01.jpg" alt="PURELLE CARE Natural Sensitive Skin Cream">
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="tag-warm">Best Seller</span>
+              <span class="skin-type">สูตรผิวแพ้ง่าย</span>
+            </div>
+            <h3>PURELLE CARE Natural Soothing Cream</h3>
+            <p>ครีมบำรุงผิวหน้าสูตรเข้มข้นจากสารสกัดธรรมชาติ ช่วยปลอบประโลมผิวแพ้ง่าย ลดรอยดำจากสิว และเติมความชุ่มชื้นให้ผิวเนียนนุ่ม</p>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="price-old">฿1,290</span>
+                <span class="price-current">฿790</span>
+              </div>
+              <button class="btn btn-primary open-modal-btn" data-item="PURELLE CARE Natural Soothing Cream (฿790)">สั่งซื้อสินค้า</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <div class="product-img-wrapper">
+            <img src="images/product-02.jpg" alt="PURELLE CARE Intensive Lift & Bright Cream">
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="tag-warm">Recommended</span>
+              <span class="skin-type">ฟื้นฟูและยกกระชับ</span>
+            </div>
+            <h3>PURELLE CARE Intensive Lift & Bright</h3>
+            <p>ครีมบำรุงสูตรฟื้นฟูผิวล้ำลึก ช่วยยกกระชับผิวหน้าให้เต่งตึง ปรับสีผิวให้สว่างกระจ่างใส ลดเลือนจุดด่างดำอย่างอ่อนโยน</p>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="price-old">฿1,490</span>
+                <span class="price-current">฿890</span>
+              </div>
+              <button class="btn btn-primary open-modal-btn" data-item="PURELLE CARE Intensive Lift & Bright (฿890)">สั่งซื้อสินค้า</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotion Section -->
+  <section id="promotion" class="promotion-section section-padding">
+    <div class="container">
+      <div class="promo-container">
+        <div class="promo-image">
+          <img src="images/promotion.jpg" alt="โปรโมชั่นพิเศษ PURELLE CARE ตั้งแต่วันนี้ - 31 ธันวาคมเท่านั้น">
+        </div>
+
+        <div class="promo-content">
+          <span class="badge badge-light">SPECIAL CAMPAIGN</span>
+          <h2>โปรโมชั่นดูแลผิวสุดพิเศษ ส่งท้ายปี!</h2>
+          <p class="promo-date">ตั้งแต่วันนี้ – 31 ธันวาคม เท่านั้น!</p>
+
+          <div class="promo-packages">
+            <div class="package-item">
+              <div class="pkg-title">
+                <strong>ดริปวิตามินผิว</strong>
+                <span>ฟื้นฟูผิวใสเร่งด่วน</span>
+              </div>
+              <div class="pkg-price">2,990.-</div>
+            </div>
+
+            <div class="package-item">
+              <div class="pkg-title">
+                <strong>โปรแกรมลดริ้วรอย</strong>
+                <span>ผิวเรียบเนียน อ่อนเยาว์</span>
+              </div>
+              <div class="pkg-price">3,250.-</div>
+            </div>
+
+            <div class="package-item">
+              <div class="pkg-title">
+                <strong>โปรแกรมยกกระชับ</strong>
+                <span>ปรับรูปหน้าเฟิร์มกระชับ</span>
+              </div>
+              <div class="pkg-price">3,590.-</div>
+            </div>
+          </div>
+
+          <div class="promo-cta-group">
+            <button class="btn btn-secondary btn-lg open-modal-btn" data-item="จองสิทธิ์โปรโมชั่นพิเศษ (ดริปวิตามิน / ลดริ้วรอย / ยกกระชับ)">จองสิทธิ์รับโปรโมชั่นทันที</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-bg">
+          <img src="images/logo.png" alt="PURELLE CARE">
+        </div>
+        <p>บำรุงผิวหน้าด้วยสารสกัดจากธรรมชาติ สูตรอ่อนโยนสำหรับผิวแพ้ง่าย ดูแลครบทั้งผลิตภัณฑ์สกินแคร์และทรีตเมนต์ผิว</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>เมนูลัด</h4>
+        <ul>
+          <li><a href="#home">หน้าแรก</a></li>
+          <li><a href="#features">จุดเด่นของเรา</a></li>
+          <li><a href="#products">ผลิตภัณฑ์</a></li>
+          <li><a href="#promotion">โปรโมชั่นพิเศษ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>ติดต่อเรา</h4>
+        <p>Website: www.PURELLECARE.com</p>
+        <p>Line Official: @PURELLE CARE</p>
+        <p>เปิดให้บริการทุกวัน: 10.00 - 20.00 น.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PURELLE CARE. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Popup สำหรับสั่งซื้อ / จองสิทธิ์ -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="modal-box">
+      <button class="modal-close" id="close-modal" aria-label="ปิดหน้าต่าง">&times;</button>
+      <span class="badge">PURELLE CARE</span>
+      <h3>ลงทะเบียนสั่งซื้อ / จองสิทธิ์</h3>
+      <p id="selected-item-text" class="selected-item">รายการที่เลือก: -</p>
+
+      <form id="booking-form">
+        <div class="form-group">
+          <label for="customer-name">ชื่อ - นามสกุล *</label>
+          <input type="text" id="customer-name" required placeholder="กรอกชื่อของคุณ">
+        </div>
+        <div class="form-group">
+          <label for="customer-phone">เบอร์โทรศัพท์ติดต่อ *</label>
+          <input type="tel" id="customer-phone" required placeholder="08X-XXX-XXXX">
+        </div>
+        <div class="form-group">
+          <label for="customer-line">Line ID (ถ้ามี)</label>
+          <input type="text" id="customer-line" placeholder="@yourline">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">ยืนยันข้อมูล</button>
+      </form>
+      <div id="form-success" class="form-success hidden">
+        <h4>บันทึกข้อมูลเรียบร้อยแล้ว!</h4>
+        <p>เจ้าหน้าที่ของ PURELLE CARE จะติดต่อกลับหาคุณโดยเร็วที่สุด ขอบคุณครับ</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
